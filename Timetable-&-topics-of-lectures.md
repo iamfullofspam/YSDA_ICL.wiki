@@ -34,7 +34,7 @@ see topics below
 09:00 - 11:00 - lecture 9 + lecture 10<br />
 14:00 - 15:30 - seminar / practical session 5<br />
 
-# Topics of lections
+# Topics of lectures
  
 1. Intro to data analysis 
 1. Classification basics
