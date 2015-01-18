@@ -1,3 +1,6 @@
+# Timetable 
+see topics below
+
 ### Monday 19th
 09:00 - 09:30 - extra time for lecturer to prepare (check equipment, etc); <br />
 09:30 - 10:30 - lecture 1<br />
@@ -30,3 +33,16 @@
 ### Wednesday 28th
 09:00 - 11:00 - lecture 9 + lecture 10<br />
 14:00 - 15:30 - seminar / practical session 5<br />
+
+# Topics of lections
+ 
+1. Intro to data analysis 
+1. Classification basics
+1. k-NN, linear and tree classifiers
+1. SVMs, model selection
+1. Regression basics
+6. Neural networks
+7. Ensemble learning (bagging and boosting)
+8. Feature selection
+9. Feature extraction
+10. Application study
