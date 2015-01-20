@@ -92,7 +92,7 @@ open link `http://192.168.59.103:8080/` in your browser.
     ssh -L 8080:ml-farm.cern.ch:8080 yournickname@lxplus.cern.ch
 
 Open link `http://localhost:8080/` in your browser.
-Pay attention, that the access there is unrestricted, so you can meet con
+Pay attention, that the access there is unrestricted, so you can face conflicts with other users. Use yout folder or special names like `<your_nickname>_notebook.ipynb`
 
 # Nothing works, last resort 
 
