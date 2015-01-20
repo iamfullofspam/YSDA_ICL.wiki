@@ -88,11 +88,17 @@ open link `http://192.168.59.103:8080/` in your browser.
 
 
 # Failed to install, but have CERN account
+(linux, Mac OS X)
 
     ssh -L 8080:ml-farm.cern.ch:8080 yournickname@lxplus.cern.ch
 
 Open link `http://localhost:8080/` in your browser.
+
 Pay attention, that the access there is unrestricted, so you can face conflicts with other users. Use yout folder or special names like `<your_nickname>_notebook.ipynb`
+
+In windows this is possible, but is made much harder via putty 
+http://superuser.com/questions/347040/how-to-make-remote-connection-ssh-tunnel-with-putty-ssh
+
 
 # Nothing works, last resort 
 
