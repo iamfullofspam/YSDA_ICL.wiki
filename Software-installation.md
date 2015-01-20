@@ -1,5 +1,6 @@
-# Installing software needed for the course
 
+# Installing software needed for the course
+## Important: if you failed to install or run docker, please look at the bottom
 
 We'll use IPython notebooks in practical tasks, this instruction is about installing virtual machine with 
 needed software. 
@@ -84,3 +85,18 @@ to mounted YSDA folder
     sudo docker run -d -p 8080:8080 -p 8086:5000 -v $(pwd)/notebooks:/notebooks -v $(pwd)/log:/logdir -v $(pwd)/ipykee:/ipykee mikari/ipython-notebook-rep
 
 open link `http://192.168.59.103:8080/` in your browser.
+
+
+# Failed to install, but have CERN account
+
+    ssh -L 8080:ml-farm.cern.ch:8080 yournickname@lxplus.cern.ch
+
+Open link `http://localhost:8080/` in your browser.
+Pay attention, that the access there is unrestricted, so you can meet con
+
+# Nothing works, last resort 
+
+<a href='https://wakari.io/'> Wakari </a> is online service which hosts IPython notebooks in the cloud.
+You can register and log in, then you'll be able to create/run notebooks in the cloud, no configuration is needed. 
+
+It lacks things we added to docker, but it will be enough for first two hometasks
