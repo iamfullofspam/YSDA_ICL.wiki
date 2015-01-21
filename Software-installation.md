@@ -22,7 +22,7 @@ Install [docker](http://www.docker.com). Check that it works:
    
 Download image of virtual machine (will take a while)
 
-    docker pull mikari/ipython-notebook-rep
+    sudo docker pull mikari/ipython-notebook-rep
 
 Finally run the image
 
