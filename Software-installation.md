@@ -18,11 +18,11 @@ with notebooks and unzip it to your home directory
 
 Install [docker](http://www.docker.com). Check that it works:
 
-    docker run hello-world
+    sudo docker run hello-world
    
 Download image of virtual machine (will take a while)
 
-    sudo docker pull mikari/ipython-notebook-rep
+    docker pull mikari/ipython-notebook-rep
 
 Finally run the image
 
